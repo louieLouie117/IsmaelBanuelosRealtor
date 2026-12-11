@@ -335,6 +335,7 @@ ul, ol{
     /* max-width: 20em; */
     margin: 0 auto ;
     justify-items: center;
+    background-color: #023A1F;
 }
 
 .landingPage-Footer p{
@@ -362,7 +363,7 @@ ul, ol{
     width: 90vw;
     padding: 50px 20px;
     row-gap: 10px;
-    background-color: #023A1F;
+    /* background-color: #023A1F; */
     margin: 20px 0;
 }
 
@@ -425,11 +426,13 @@ ul, ol{
     justify-content: center;
     padding-top: 30px;
     row-gap: 30px;
+    /* background-color: #023A1F; */
 }
 
 .Videos-Container>video{
     border-radius: 10px;
     background-color: black;
+    margin: 30px;
     /* aspect-ratio for phones */
 
 }
