@@ -359,7 +359,7 @@ ul, ol{
 
 .Review-Container{
     display: grid;
-    /* width: 100vw; */
+    width: 90vw;
     padding: 50px 20px;
     row-gap: 10px;
     background-color: #023A1F;
